@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Core Dark Editorial Palette — zero purple/pink/cyan gradients */
+    --bg-stage: #0A0A0C;
+    --bg-surface: #111115;
+    --bg-elevated: #17171D;
+    --ink-primary: #EDEAE3;
+    /* Secondary & muted inks strictly >= 4.5:1 WCAG AA even on #16161C surfaces */
+    --ink-secondary: #B8B4AA; /* ~8.8:1 on #141419 */
+    --ink-muted: #9E9A90;     /* ~6.4:1 on #141419 */
+    --accent: #FFB347;
+    --accent-dim: rgba(255, 179, 71, 0.16);
+    --hairline: rgba(237, 234, 227, 0.13);
+    --hairline-strong: rgba(237, 234, 227, 0.26);
+
+    /* Unified fluid section spacing scale */
+    --section-py: clamp(4.25rem, 7.5vw, 7rem);
+    --section-px: clamp(1.25rem, 4vw, 3rem);
+    --section-gap: clamp(2.25rem, 4.5vw, 4rem);
+
+    /* Unified Motion System */
+    --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+    --dur-micro: 200ms;
+    --dur-element: 600ms;
+    --dur-section: 1100ms;
+
+    /* Typography System */
+    --font-display: 'Cabinet Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-serif: 'Instrument Serif', Georgia, serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    --font-bn: 'Hind Siliguri', 'Inter', sans-serif;
+  }
+
+  html {
+    background-color: var(--bg-stage);
+    color: var(--ink-primary);
+    font-family: var(--font-body);
+    font-size: 16px;
+    scroll-behavior: auto;
+    overflow-x: clip;
+  }
+
+  html[lang="bn"] body {
+    font-family: var(--font-bn);
+  }
+
+  /* Ensure Bengali display/serif headings switch cleanly to Hind Siliguri when toggled */
+  html[lang="bn"] .font-editorial,
+  html[lang="bn"] .font-display,
+  html[lang="bn"] .font-grotesk {
+    font-family: var(--font-bn);
+  }
+
+  body {
+    background-color: var(--bg-stage);
+    color: var(--ink-primary);
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Custom fine-pointer cursor hides default only when enhanced cursor active */
+  @media (hover: hover) and (pointer: fine) {
+    body.has-custom-cursor,
+    body.has-custom-cursor a,
+    body.has-custom-cursor button {
+      cursor: none;
+    }
+  }
+
+  /* Accessible focus ring in warm amber */
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  /* Keep pointer click focus sleek on text inputs without hiding keyboard focus-visible ring */
+  input:focus:not(:focus-visible),
+  textarea:focus:not(:focus-visible) {
+    outline: none;
+  }
+}
+
+/* Unified Section Container Padding + clean fixed-header anchor clearance */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+.section-pad {
+  padding-block: var(--section-py);
+  padding-inline: var(--section-px);
+}
+
+.section-px {
+  padding-inline: var(--section-px);
+}
+
+/* Typography helpers */
+.font-display,
+.font-grotesk {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono-label {
+  font-family: var(--font-mono);
+  font-size: max(0.75rem, 12px); /* Enforce strict >= 12px floor for mono labels */
+}
+
+.font-bangla {
+  font-family: var(--font-bn);
+}
+
+/* Hero Y-arm safe vertical clip mask: clips vertically for reveal, never clips left/right glyph overhang */
+.hero-line-mask {
+  overflow-x: visible;
+  overflow-y: clip;
+  overflow-clip-margin: 0.14em;
+  padding-inline: 0.1em;
+  margin-inline: -0.1em;
+  padding-block: 0.04em 0.08em;
+}
+
+/* Subtle analog film grain via inline SVG fractalNoise */
+.grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  opacity: 0.04;
+  mix-blend-mode: overlay;
+}
+
+/* Architectural diagonal-cut mask for About portrait slot */
+.portrait-mask {
+  clip-path: polygon(0 0, 100% 0, 100% 88%, 85% 100%, 0 100%);
+}
+
+/* Infinite smooth language marquee */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 34s linear infinite;
+  will-change: transform;
+}
+
+.marquee-track:hover .animate-marquee,
+.marquee-track:focus-within .animate-marquee {
+  animation-play-state: paused;
+}
+
+/* Custom thin dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0C;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(237, 234, 227, 0.22);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FFB347;
+}
+
+/* Subtle browser screen hover frame zoom */
+.project-media-clip {
+  transition: transform var(--dur-element) var(--ease-editorial);
+}
+
+/* Respect prefers-reduced-motion globally */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-marquee {
+    animation: none !important;
+  }
+}
