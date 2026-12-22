@@ -1,6 +1,6 @@
 # Tanmoy — Portfolio
 
-Dark editorial portfolio for **Tanmoy Chandra Deb**, Computer Science & Engineering (CSE) undergraduate at **Gopalganj Science and Technology University (GSTU)**, focused primarily on **Data Science & Machine Learning** in Python, with **MERN Stack** development as a secondary track. Supports bilingual **EN / বাংলা** switching.
+Dark editorial portfolio for **Tanmoy Chandra Deb**, Computer Science & Engineering (CSE) undergraduate at **Gopalganj Science and Technology University (GSTU)**, focused on **Data Science & Machine Learning** in Python, with foundational **MERN** web development as a secondary skill. Supports bilingual **EN / বাংলা** switching.
 
 ## Tech Stack
 

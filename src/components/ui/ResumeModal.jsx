@@ -168,7 +168,7 @@ export default function ResumeModal({ open, onClose }) {
                       {SITE_META.fullName}
                     </h3>
                     <p className="mt-1 font-mono-label text-xs uppercase tracking-[0.14em] text-[#FFB347]">
-                      Data Science &amp; MERN Stack · {SITE_META.departmentShort} ·{' '}
+                      Data Science &amp; Machine Learning · {SITE_META.departmentShort} ·{' '}
                       {SITE_META.universityShort}
                     </p>
                     <p className="mt-2 font-mono-label text-xs text-[#B8B4AA]">

@@ -252,7 +252,7 @@ export default function Hero({ canRender3D, isMobile, reducedMotion = false, rea
             transition={{ duration: 0.65, delay: 0.05, ease: EASE }}
             className="font-mono-label text-xs uppercase tracking-[0.14em] text-[#FFB347] sm:tracking-[0.16em]"
           >
-            <span className="sm:hidden">DATA SCIENCE &amp; MERN</span>
+            <span className="sm:hidden">DATA SCIENCE &amp; ML</span>
             <span className="hidden sm:inline">{t(HERO_COPY.eyebrow)}</span>
           </m.p>
         </div>
@@ -288,7 +288,7 @@ export default function Hero({ canRender3D, isMobile, reducedMotion = false, rea
           {/* LAYER 1: Centered solid monumental TANMOY — bold near edge-to-edge on phones AND desktop */}
           <h1 className="pointer-events-none relative z-10 select-none text-center font-display text-[clamp(4.15rem,20.5vw,5.6rem)] font-extrabold uppercase leading-[0.88] tracking-[-0.035em] text-[#EDEAE3] sm:text-[clamp(5.6rem,18.8vw,10.5rem)] lg:text-[clamp(8.5rem,min(20.5vw,29vh),20.5rem)]">
             <span className="sr-only">
-              Tanmoy — Data Science Student &amp; MERN Stack Developer at GSTU, Bangladesh
+              Tanmoy — Data Science &amp; Machine Learning Student at GSTU, Bangladesh
             </span>
             <span aria-hidden="true" className="hero-line-mask block">
               <m.span

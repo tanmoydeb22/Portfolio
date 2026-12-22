@@ -1,66 +1,85 @@
 %PDF-1.4
-1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
-2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
-3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >> endobj
-4 0 obj << /Length 5782 >> stream
-q 0.85 0.56 0.14 rg 48 806 499 3 re f Q
-BT /F2 21 Tf 0.06 0.06 0.08 rg 1 0 0 1 48 782 Tm (TANMOY CHANDRA DEB) Tj ET
-BT /F1 9.2 Tf 0.42 0.4 0.36 rg 1 0 0 1 48 765 Tm (MERN STACK DEVELOPER  |  DATA SCIENCE  |  CSE UNDERGRADUATE \(GSTU\)) Tj ET
-BT /F1 8.4 Tf 0.28 0.27 0.25 rg 1 0 0 1 48 751 Tm (Dhaka, Bangladesh \(UTC+6\)  |  +880 1965-986957  |  tanmoychadradeb@gmail.com  |  github.com/tanmoydeb22) Tj ET
-q 0.82 0.82 0.82 RG 0.75 w 48 740 m 547 740 l S Q
-BT /F2 9.5 Tf 0.76 0.46 0.08 rg 1 0 0 1 48 724 Tm (PROFILE) Tj ET
-BT /F1 9.2 Tf 0.16 0.16 0.18 rg 1 0 0 1 48 710 Tm (Computer Science & Engineering student at Gopalganj Science and Technology University \(GSTU\), Bangladesh.) Tj ET
-BT /F1 9.2 Tf 0.16 0.16 0.18 rg 1 0 0 1 48 697.5 Tm (Focused on building practical full-stack web products using the MERN stack alongside applied Data Science) Tj ET
-BT /F1 9.2 Tf 0.16 0.16 0.18 rg 1 0 0 1 48 685 Tm (workflows in Python. Experience spanning B2B marketplaces, university portals, healthcare, and tutor matching.) Tj ET
-q 0.82 0.82 0.82 RG 0.75 w 48 669.5 m 547 669.5 l S Q
-BT /F2 9.5 Tf 0.76 0.46 0.08 rg 1 0 0 1 48 653.5 Tm (EDUCATION) Tj ET
-BT /F2 9.8 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 639 Tm (B.Sc. in Computer Science and Engineering \(CSE\)) Tj ET
-BT /F1 8.8 Tf 0.42 0.4 0.36 rg 1 0 0 1 478 639 Tm (2022 - Present) Tj ET
-BT /F1 9 Tf 0.25 0.24 0.22 rg 1 0 0 1 48 627 Tm (Gopalganj Science and Technology University \(GSTU\)) Tj ET
-BT /F2 9.8 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 612.5 Tm (Higher Secondary Certificate \(HSC\) - Science) Tj ET
-BT /F1 8.8 Tf 0.42 0.4 0.36 rg 1 0 0 1 478 612.5 Tm (2022) Tj ET
-BT /F1 9 Tf 0.25 0.24 0.22 rg 1 0 0 1 48 600.5 Tm (Govt. Science College) Tj ET
-BT /F2 9.8 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 586 Tm (Secondary School Certificate \(SSC\) - Science) Tj ET
-BT /F1 8.8 Tf 0.42 0.4 0.36 rg 1 0 0 1 478 586 Tm (2020) Tj ET
-BT /F1 9 Tf 0.25 0.24 0.22 rg 1 0 0 1 48 574 Tm (Govt. Science College Attached High School) Tj ET
-q 0.82 0.82 0.82 RG 0.75 w 48 560.5 m 547 560.5 l S Q
-BT /F2 9.5 Tf 0.76 0.46 0.08 rg 1 0 0 1 48 543.5 Tm (TECHNICAL SKILLS) Tj ET
-BT /F2 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 529 Tm (Languages:) Tj ET
-BT /F1 9.2 Tf 0.22 0.21 0.2 rg 1 0 0 1 128 529 Tm (JavaScript, Python, C, C++, SQL) Tj ET
-BT /F2 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 516.5 Tm (MERN & Web:) Tj ET
-BT /F1 9.2 Tf 0.22 0.21 0.2 rg 1 0 0 1 128 516.5 Tm (MongoDB, Express.js, React, Node.js, Tailwind CSS, Socket.io, REST APIs) Tj ET
-BT /F2 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 504 Tm (Data Science:) Tj ET
-BT /F1 9.2 Tf 0.22 0.21 0.2 rg 1 0 0 1 128 504 Tm (Pandas, NumPy, Matplotlib, Scikit-learn) Tj ET
-BT /F2 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 491.5 Tm (Tools:) Tj ET
-BT /F1 9.2 Tf 0.22 0.21 0.2 rg 1 0 0 1 128 491.5 Tm (Git, GitHub, Postman, VS Code) Tj ET
-q 0.82 0.82 0.82 RG 0.75 w 48 476 m 547 476 l S Q
-BT /F2 9.5 Tf 0.76 0.46 0.08 rg 1 0 0 1 48 460 Tm (SELECTED PROJECTS) Tj ET
-BT /F2 9.8 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 444.5 Tm (FruitXchange  -  B2B Fruit Marketplace) Tj ET
-BT /F3 8.3 Tf 0.45 0.42 0.36 rg 1 0 0 1 48 433 Tm (Next.js, React, Express, MongoDB, Socket.io, Tailwind CSS) Tj ET
-BT /F1 8.8 Tf 0.2 0.2 0.22 rg 1 0 0 1 56 421.5 Tm (Connects regional Bangladeshi orchard farmers directly with wholesale buyers via structured harvest lots,) Tj ET
-BT /F1 8.8 Tf 0.2 0.2 0.22 rg 1 0 0 1 56 410.5 Tm (bulk inquiry workflows, real-time Socket.io negotiation chat, bilingual UI, and automated order schedules.) Tj ET
-BT /F2 9.8 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 392.5 Tm (FabricLink BD  -  B2B Garments Fabric & Accessories Portal) Tj ET
-BT /F3 8.3 Tf 0.45 0.42 0.36 rg 1 0 0 1 48 381 Tm (React, Vite, Express, MongoDB, Socket.io, Leaflet, Recharts) Tj ET
-BT /F1 8.8 Tf 0.2 0.2 0.22 rg 1 0 0 1 56 369.5 Tm (Digital sourcing portal for Bangladesh garment manufacturers to browse fabric GSM/MOQ catalogs,) Tj ET
-BT /F1 8.8 Tf 0.2 0.2 0.22 rg 1 0 0 1 56 358.5 Tm (message verified textile suppliers in real time, manage bulk orders, and track shipments across hubs.) Tj ET
-BT /F2 9.8 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 340.5 Tm (CareBridge  -  Telemedicine Platform) Tj ET
-BT /F3 8.3 Tf 0.45 0.42 0.36 rg 1 0 0 1 48 329 Tm (React, Express, MySQL, Socket.io, WebRTC, Tailwind CSS) Tj ET
-BT /F1 8.8 Tf 0.2 0.2 0.22 rg 1 0 0 1 56 317.5 Tm (Remote healthcare system offering specialist search, appointment booking, real-time chat and video) Tj ET
-BT /F1 8.8 Tf 0.2 0.2 0.22 rg 1 0 0 1 56 306.5 Tm (consultations, structured digital prescriptions, family health records, and symptom-based matching.) Tj ET
-BT /F2 9.8 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 288.5 Tm (GSTU Course Registration System  -  University Academic Portal) Tj ET
-BT /F3 8.3 Tf 0.45 0.42 0.36 rg 1 0 0 1 48 277 Tm (React, TypeScript, Express, MySQL, SSLCommerz, PDFKit) Tj ET
-BT /F1 8.8 Tf 0.2 0.2 0.22 rg 1 0 0 1 56 265.5 Tm (Role-based Student, Teacher, Staff, and Admin portal for GSTU automating semester course enrollment,) Tj ET
-BT /F1 8.8 Tf 0.2 0.2 0.22 rg 1 0 0 1 56 254.5 Tm (SSLCommerz fee payment webhooks, academic transcripts, QR/barcode admit cards, and grade boards.) Tj ET
-BT /F2 9.8 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 236.5 Tm (TutorKhujo  -  Tutor Matching Platform) Tj ET
-BT /F3 8.3 Tf 0.45 0.42 0.36 rg 1 0 0 1 48 225 Tm (React, Vite, Express, MySQL/Sequelize, Socket.io, Tailwind CSS) Tj ET
-BT /F1 8.8 Tf 0.2 0.2 0.22 rg 1 0 0 1 56 213.5 Tm (Location-aware tuition marketplace covering Bangladesh districts and upazilas with guardian job boards,) Tj ET
-BT /F1 8.8 Tf 0.2 0.2 0.22 rg 1 0 0 1 56 202.5 Tm (tutor profile filters, bookmarking, instant messaging, and structured application workflows.) Tj ET
-q 0.88 0.88 0.88 RG 0.5 w 48 54 m 547 54 l S Q
-BT /F3 8 Tf 0.5 0.48 0.44 rg 1 0 0 1 48 38 Tm (Generated for portfolio preview - replace public/resume.pdf with your signed PDF CV anytime.) Tj ET
-endstream endobj
-5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
-6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
-7 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >> endobj
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+7 0 obj
+<< /Length 7067 >>
+stream
+0.82 0.56 0.16 rg 48 808 499 3.5 re f
+BT /F2 20.5 Tf 0.06 0.06 0.08 rg 1 0 0 1 48 782 Tm (TANMOY CHANDRA DEB) Tj ET
+BT /F1 9 Tf 0.42 0.4 0.36 rg 1 0 0 1 48 766 Tm (DATA SCIENCE & MACHINE LEARNING  |  CSE UNDERGRADUATE \(GSTU\)) Tj ET
+BT /F1 8.2 Tf 0.28 0.27 0.25 rg 1 0 0 1 48 752 Tm (Dhaka, Bangladesh \(UTC+6\)  |  +880 1965-986957  |  tanmoychadradeb@gmail.com  |  tanmoydeb.xyz  |  github.com/tanmoydeb22) Tj ET
+0.6 w 0.85 0.84 0.8 RG 48 742 m 547 742 l S
+BT /F2 9.2 Tf 0.72 0.46 0.1 rg 1 0 0 1 48 724 Tm (PROFILE) Tj ET
+BT /F1 8.9 Tf 0.16 0.16 0.18 rg 1 0 0 1 48 710 Tm (Computer Science & Engineering undergraduate at Gopalganj Science and Technology University \(GSTU\), Bangladesh.) Tj ET
+BT /F1 8.9 Tf 0.16 0.16 0.18 rg 1 0 0 1 48 697.5 Tm (Focused on Data Science and Machine Learning in Python \(Pandas, NumPy, Matplotlib, Scikit-learn, FastAPI\) - building) Tj ET
+BT /F1 8.9 Tf 0.16 0.16 0.18 rg 1 0 0 1 48 685 Tm (end-to-end predictive pipelines and inference APIs, supported by foundational web development skills \(MERN & SQL\).) Tj ET
+BT /F2 9.2 Tf 0.72 0.46 0.1 rg 1 0 0 1 48 662 Tm (EDUCATION) Tj ET
+BT /F2 9.3 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 647.5 Tm (B.Sc. in Computer Science and Engineering \(CSE\)) Tj ET
+BT /F1 8.5 Tf 0.42 0.4 0.36 rg 1 0 0 1 458 647.5 Tm (Nov 2023 - Present) Tj ET
+BT /F1 8.6 Tf 0.3 0.3 0.32 rg 1 0 0 1 48 636 Tm (Gopalganj Science and Technology University \(GSTU\)) Tj ET
+BT /F2 9.3 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 621.5 Tm (Higher Secondary Certificate \(HSC\) - Science) Tj ET
+BT /F1 8.5 Tf 0.42 0.4 0.36 rg 1 0 0 1 520 621.5 Tm (2022) Tj ET
+BT /F1 8.6 Tf 0.3 0.3 0.32 rg 1 0 0 1 48 610 Tm (Govt. Science College) Tj ET
+BT /F2 9.3 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 595.5 Tm (Secondary School Certificate \(SSC\) - Science) Tj ET
+BT /F1 8.5 Tf 0.42 0.4 0.36 rg 1 0 0 1 520 595.5 Tm (2020) Tj ET
+BT /F1 8.6 Tf 0.3 0.3 0.32 rg 1 0 0 1 48 584 Tm (Govt. Science College Attached High School) Tj ET
+0.5 w 0.88 0.87 0.84 RG 48 574 m 547 574 l S
+BT /F2 9.2 Tf 0.72 0.46 0.1 rg 1 0 0 1 48 560 Tm (TECHNICAL SKILLS) Tj ET
+BT /F2 8.8 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 545.5 Tm (Data Science & ML:) Tj ET
+BT /F1 8.5 Tf 0.22 0.22 0.24 rg 1 0 0 1 142 545.5 Tm (Python, Pandas, NumPy, Matplotlib, Scikit-learn, FastAPI, Pydantic) Tj ET
+BT /F2 8.8 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 532.7 Tm (Languages:) Tj ET
+BT /F1 8.5 Tf 0.22 0.22 0.24 rg 1 0 0 1 142 532.7 Tm (Python, SQL, JavaScript, C, C++) Tj ET
+BT /F2 8.8 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 519.9000000000001 Tm (Web \(Secondary\):) Tj ET
+BT /F1 8.5 Tf 0.22 0.22 0.24 rg 1 0 0 1 142 519.9000000000001 Tm (React, Node.js, Express, MongoDB, Tailwind CSS, HTML5, CSS3) Tj ET
+BT /F2 8.8 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 507.1000000000001 Tm (Developer Tools:) Tj ET
+BT /F1 8.5 Tf 0.22 0.22 0.24 rg 1 0 0 1 142 507.1000000000001 Tm (Git, GitHub, Postman, VS Code) Tj ET
+0.5 w 0.88 0.87 0.84 RG 48 496.30000000000007 m 547 496.30000000000007 l S
+BT /F2 9.2 Tf 0.72 0.46 0.1 rg 1 0 0 1 48 482.30000000000007 Tm (SELECTED PROJECTS) Tj ET
+BT /F2 9.2 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 467.30000000000007 Tm (MindPulse - Student Mental Health Score Predictor  \(Live: mindpulse-22f6.onrender.com\)) Tj ET
+BT /F3 7.6 Tf 0.44 0.42 0.38 rg 1 0 0 1 48 456.30000000000007 Tm (Python, Scikit-learn, Pandas, Random Forest, FastAPI, Pydantic, JS  |  github.com/tanmoydeb22/MindPulse-Student_Mental_Health_Predictor) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 445.1000000000001 Tm (Predicts student Mental Health Score \(0-10\) on 5,000 records and 12 features \(80/20 split\) via a unified scikit-learn) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 434.50000000000006 Tm (Pipeline + ColumnTransformer \(StandardScaler, OrdinalEncoder, OneHotEncoder\). Tuned Random Forest \(5-fold) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 423.90000000000003 Tm (RandomizedSearchCV\) reached Test R2 0.8997, MAE 0.3149, RMSE 0.4232 \(vs Linear Regression R2 0.7514\), served via FastAPI.) Tj ET
+BT /F2 9.2 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 406.8 Tm (CareBridge - Telemedicine & Clinical Platform) Tj ET
+BT /F3 7.6 Tf 0.44 0.42 0.38 rg 1 0 0 1 48 395.8 Tm (React, Node.js, Express, MySQL, Socket.io, WebRTC, Tailwind CSS) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 384.6 Tm (Remote clinical consultation prototype supporting hospital/doctor search, slot booking, Socket.io chat and WebRTC video) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 374 Tm (calls, structured digital prescriptions, family profiles, and symptom questionnaires.) Tj ET
+BT /F2 9.2 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 356.9 Tm (FruitXchange - B2B Agri-Commerce Marketplace) Tj ET
+BT /F3 7.6 Tf 0.44 0.42 0.38 rg 1 0 0 1 48 345.9 Tm (React, Next.js, Node.js, Express, MongoDB, Socket.io, Tailwind CSS) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 334.7 Tm (B2B wholesale fruit portal connecting regional growers and buyers with verified lot listings, structured bulk inquiry) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 324.09999999999997 Tm (workflows, Socket.io negotiation rooms, QR order verification, and bilingual EN/BN support.) Tj ET
+BT /F2 9.2 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 306.99999999999994 Tm (FabricLink BD - B2B Garments & Textile Portal) Tj ET
+BT /F3 7.6 Tf 0.44 0.42 0.38 rg 1 0 0 1 48 295.99999999999994 Tm (React, Vite, Express, MongoDB, Socket.io, Leaflet, Tailwind CSS) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 284.79999999999995 Tm (Textile sourcing prototype enabling buyers to browse fabric GSM/MOQ catalogs, verify suppliers, map hubs via Leaflet,) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 274.19999999999993 Tm (message in real time, and track order and shipment stages.) Tj ET
+BT /F2 9.2 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 257.0999999999999 Tm (GSTU Course Registration System - University Academic Portal) Tj ET
+BT /F3 7.6 Tf 0.44 0.42 0.38 rg 1 0 0 1 48 246.0999999999999 Tm (React, TypeScript, Express, MySQL, SSLCommerz, PDFKit  |  github.com/tanmoydeb22/GSTU_Portal) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 234.89999999999992 Tm (Multi-role Student, Teacher, Staff, and Admin university portal automating semester course enrollment, SSLCommerz fee) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 224.29999999999993 Tm (payment webhooks, GPA tracking, grading workflows, and QR/barcode PDF admit cards and transcripts.) Tj ET
+BT /F2 9.2 Tf 0.08 0.08 0.1 rg 1 0 0 1 48 207.19999999999993 Tm (TutorKhujo - Location-Aware Tutor Matching) Tj ET
+BT /F3 7.6 Tf 0.44 0.42 0.38 rg 1 0 0 1 48 196.19999999999993 Tm (React, Vite, Express, MySQL, Sequelize, Socket.io, Tailwind CSS) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 184.99999999999994 Tm (Two-sided guardian and tutor board structured around Bangladesh districts/upazilas, Bangla/English medium, class level,) Tj ET
+BT /F1 8.3 Tf 0.2 0.2 0.22 rg 1 0 0 1 54 174.39999999999995 Tm (BDT budget filtering, saved posts, and direct Socket.io messaging.) Tj ET
+0.5 w 0.88 0.87 0.84 RG 48 48 m 547 48 l S
+BT /F3 7.8 Tf 0.48 0.46 0.42 rg 1 0 0 1 48 35 Tm (Generated for tanmoydeb.xyz portfolio preview - replace public/resume.pdf with your signed CV anytime.) Tj ET
+endstream
+endobj
 xref
 0 8
 0000000000 65535 f 
@@ -68,10 +87,11 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000261 00000 n 
-0000006095 00000 n 
-0000006165 00000 n 
-0000006240 00000 n 
-trailer << /Size 8 /Root 1 0 R >>
+0000000331 00000 n 
+0000000406 00000 n 
+0000000484 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
 startxref
-6318
+7603
 %%EOF

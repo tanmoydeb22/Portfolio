@@ -343,7 +343,7 @@ export default function Contact({ onNotify }) {
                   type="text"
                   value={form.topic}
                   onChange={(e) => updateField('topic', e.target.value)}
-                  placeholder="Data Science / ML internship, analytics work, or MERN build"
+                  placeholder="Data Science / ML internship, data analysis, or research project"
                   className="mt-2 w-full border-b border-[#EDEAE3]/24 bg-transparent pb-3 text-base text-[#EDEAE3] placeholder:text-[#8F8B82] transition-colors focus:border-[#FFB347]"
                 />
               </div>

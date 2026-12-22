@@ -39,8 +39,8 @@ export const SITE_META = {
 
 export const HERO_COPY = {
   eyebrow: {
-    en: 'DATA SCIENCE & MERN STACK — BANGLADESH',
-    bn: 'ডেটা সায়েন্স ও মার্ন স্ট্যাক — বাংলাদেশ',
+    en: 'DATA SCIENCE & MACHINE LEARNING — BANGLADESH',
+    bn: 'ডেটা সায়েন্স ও মেশিন লার্নিং — বাংলাদেশ',
   },
   interlockPrefix: {
     en: 'Building',
@@ -51,8 +51,8 @@ export const HERO_COPY = {
     bn: 'ডেটা-চালিত সফটওয়্যার।',
   },
   positioning: {
-    en: 'Focused on Data Science and predictive ML pipelines in Python — backed by full-stack MERN engineering for real-world digital products in Bangladesh.',
-    bn: 'পাইথনে ডেটা সায়েন্স ও মেশিন লার্নিং পাইপলাইন আমার মূল ক্ষেত্র — পাশাপাশি বাংলাদেশের বাস্তব সমস্যার জন্য মার্ন স্ট্যাকে ফুল-স্ট্যাক ওয়েব প্রোডাক্ট তৈরি করি।',
+    en: 'Focused on Data Science and Machine Learning in Python — building predictive pipelines and FastAPI services, supported by foundational web development.',
+    bn: 'পাইথনে ডেটা সায়েন্স ও মেশিন লার্নিং আমার মূল ক্ষেত্র — প্রেডিক্টিভ পাইপলাইন ও FastAPI মডেল ডেলিভারি, পাশাপাশি প্রয়োজনীয় ওয়েব ডেভেলপমেন্ট দক্ষতা।',
   },
   scrollCue: {
     en: 'Scroll to inspect',
@@ -75,13 +75,13 @@ export const ABOUT_DATA = {
   bio: {
     en: [
       'I am Tanmoy, a Computer Science & Engineering undergraduate at Gopalganj Science and Technology University (GSTU), based in Bangladesh.',
-      'My primary focus is Data Science and Machine Learning in Python — taking tabular datasets from cleaning, exploratory analysis, and cross-validated Scikit-learn modeling all the way to FastAPI inference services.',
-      'Alongside Data Science, I build full-stack web products with the MERN stack and SQL — from telemedicine and academic portals to B2B marketplaces grounded in real local workflows.',
+      'My focus is fully on Data Science and Machine Learning in Python — working with Pandas, NumPy, Matplotlib, and Scikit-learn to take tabular datasets from exploration and cross-validated modeling to FastAPI inference services.',
+      'As a secondary skill, I use foundational MERN and SQL web technologies to turn models and local project ideas into usable browser interfaces.',
     ],
     bn: [
       'আমি তন্ময়, গোপালগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (GSTU)-এর কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং (CSE) বিভাগের একজন শিক্ষার্থী।',
-      'আমার প্রধান কাজের ক্ষেত্র হলো পাইথনে ডেটা সায়েন্স ও মেশিন লার্নিং — ডেটা ক্লিনিং, বিশ্লেষণ ও Scikit-learn মডেলিং থেকে শুরু করে FastAPI দিয়ে প্রোডাকশন এপিআই তৈরি।',
-      'পাশাপাশি MERN স্ট্যাক ও SQL ব্যবহার করে বাস্তব প্রয়োজনের ফুল-স্ট্যাক ওয়েব সিস্টেম তৈরি করি — টেলিমেডিসিন ও বিশ্ববিদ্যালয় পোর্টাল থেকে বিটুবি মার্কেটপ্লেস পর্যন্ত।',
+      'আমার সম্পূর্ণ মনোযোগ পাইথনে ডেটা সায়েন্স ও মেশিন লার্নিং-এ — Pandas, NumPy, Matplotlib এবং Scikit-learn দিয়ে ডেটা বিশ্লেষণ ও মডেলিং থেকে শুরু করে FastAPI-তে প্রোডাকশন এপিআই তৈরি।',
+      'সহায়ক দক্ষতা হিসেবে প্রয়োজনে MERN ও SQL ব্যবহার করে মডেল ও প্রোটোটাইপগুলোকে কার্যকর ওয়েব ইন্টারফেসে রূপ দিই।',
     ],
   },
   // Grounded facts (zero inflated statistics)
@@ -99,12 +99,12 @@ export const ABOUT_DATA = {
       index: 'B',
       label: { en: 'Primary Focus', bn: 'মূল লক্ষ্য' },
       value: {
-        en: 'Data Science & ML · Secondary: MERN Stack',
-        bn: 'ডেটা সায়েন্স ও এমএল · পাশাপাশি মার্ন স্ট্যাক',
+        en: 'Data Science & Machine Learning',
+        bn: 'ডেটা সায়েন্স ও মেশিন লার্নিং',
       },
       detail: {
-        en: 'Python, Pandas, NumPy, Matplotlib, Scikit-learn pipelines & FastAPI inference — paired with end-to-end MERN & SQL web engineering.',
-        bn: 'Python, Pandas, NumPy, Matplotlib, Scikit-learn পাইপলাইন ও FastAPI — পাশাপাশি MERN ও SQL দিয়ে ফুল-স্ট্যাক ওয়েব ইঞ্জিনিয়ারিং।',
+        en: 'Python, Pandas, NumPy, Matplotlib, Scikit-learn pipelines & FastAPI inference — supported by foundational web skills (React, Node.js, SQL/MongoDB).',
+        bn: 'Python, Pandas, NumPy, Matplotlib, Scikit-learn পাইপলাইন ও FastAPI — পাশাপাশি সহায়ক ওয়েব দক্ষতা (React, Node.js, SQL/MongoDB)।',
       },
     },
   ],
@@ -201,29 +201,29 @@ export const SKILLS_DATA = {
       code: '02',
       category: { en: 'Languages', bn: 'প্রোগ্রামিং ভাষা' },
       summary: {
-        en: 'Core languages spanning data scripting, relational querying, full-stack web systems, and algorithmic problem solving.',
-        bn: 'ডেটা স্ক্রিপ্টিং, ডেটাবেজ কোয়েরি, ওয়েব সিস্টেম এবং অ্যালগরিদম সমাধানের মূল ভাষা।',
+        en: 'Core languages led by Python and SQL for data analysis and ML, alongside C/C++ coursework and JavaScript for web prototypes.',
+        bn: 'ডেটা বিশ্লেষণ ও এমএল-এর জন্য Python ও SQL প্রধান ভাষা — পাশাপাশি CSE কোর্সওয়ার্কে C/C++ এবং ওয়েব প্রোটোটাইপে JavaScript।',
       },
       items: ['Python', 'SQL', 'JavaScript', 'C', 'C++'],
       usageNotes: [
         { term: 'Python', note: 'Primary language for exploratory data analysis, tabular cleaning, feature engineering, ML modeling, and FastAPI services.' },
-        { term: 'SQL', note: 'Normalized relational schemas, joins, constraints, and analytical/transactional querying.' },
-        { term: 'JavaScript (ES2023+)', note: 'Full-stack frontend interfaces, Node.js REST APIs, and real-time WebSocket state.' },
+        { term: 'SQL', note: 'Normalized relational schemas, joins, constraints, and structured querying.' },
+        { term: 'JavaScript (ES2023+)', note: 'Interactive frontends, API integration, and supporting web project workflows.' },
         { term: 'C / C++', note: 'Data structures, algorithms, memory fundamentals, and university CSE coursework.' },
       ],
     },
     {
       code: '03',
-      category: { en: 'MERN Stack', bn: 'মার্ন স্ট্যাক' },
+      category: { en: 'Web & MERN (Secondary)', bn: 'ওয়েব ও মার্ন (সহায়ক)' },
       summary: {
-        en: 'Secondary engineering track — end-to-end JavaScript web architecture turning data models and real workflows into responsive products.',
-        bn: 'সহায়ক দক্ষতা — ডেটাবেজ মডেলিং ও এপিআই সিকিউরিটি থেকে শুরু করে রেস্পন্সিভ ফুল-স্ট্যাক ওয়েব অ্যাপ্লিকেশন নির্মাণ।',
+        en: 'Working familiarity (secondary) — used to build functional browser interfaces, basic REST APIs, and student web prototypes.',
+        bn: 'সহায়ক দক্ষতা — প্রোটোটাইপ, ড্যাশবোর্ড ও সাধারণ REST API-ভিত্তিক ওয়েব ইন্টারফেস তৈরিতে ব্যবহৃত।',
       },
       items: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS'],
       usageNotes: [
-        { term: 'React + Tailwind CSS', note: 'Component architectures, accessible forms, role-based dashboards, responsive design systems.' },
-        { term: 'Node.js + Express', note: 'Modular controllers, JWT authentication, rate limiting, file uploads, and Socket.io rooms.' },
-        { term: 'MongoDB', note: 'Document modeling for B2B product catalogs, wholesale inquiries, chat threads, and orders.' },
+        { term: 'React + Tailwind CSS', note: 'Responsive UI components, forms, and dashboard views for prototypes and portals.' },
+        { term: 'Node.js + Express', note: 'REST API routing, authentication basics, and backend integration for web projects.' },
+        { term: 'MongoDB', note: 'Document storage for catalogs, inquiries, and application records.' },
       ],
     },
     {
@@ -247,8 +247,8 @@ export const PROJECTS_DATA = {
   sectionIndex: '03',
   sectionLabel: { en: 'Selected Works', bn: 'নির্বাচিত প্রজেক্ট' },
   heading: {
-    en: 'Six Systems Across Machine Learning & Full-Stack Web',
-    bn: 'মেশিন লার্নিং ও ফুল-স্ট্যাক ওয়েবে নির্মিত ছয়টি সিস্টেম',
+    en: 'ML Flagship & Supporting Web Projects',
+    bn: 'মেশিন লার্নিং ও সহায়ক ওয়েব প্রজেক্টসমূহ',
   },
   items: [
     {
@@ -262,7 +262,7 @@ export const PROJECTS_DATA = {
       title: 'MindPulse — Student Mental Health Score Predictor',
       category: 'Machine Learning & Prediction API',
       year: '2026',
-      role: 'ML Engineer & Backend Developer',
+      role: 'ML & FastAPI Developer',
       problem: {
         en: 'Student mental wellbeing is shaped by overlapping behavioral, social media, daily routine, and stress factors that are hard to quantify consistently without a validated predictive pipeline.',
         bn: 'শিক্ষার্থীদের মানসিক সুস্থতা জীবনযাত্রা, সোশ্যাল মিডিয়া ব্যবহার, দৈনন্দিন রুটিন ও মানসিক চাপের সমন্বিত প্রভাবে নির্ভরশীল — যাচাইকৃত প্রেডিক্টিভ পাইপলাইন ছাড়া এর ধারাবাহিক মূল্যায়ন কঠিন।',
@@ -302,7 +302,7 @@ export const PROJECTS_DATA = {
       title: 'CareBridge',
       category: 'Telemedicine & Clinical Platform',
       year: '2026',
-      role: 'Full-Stack Developer',
+      role: 'Project Developer',
       problem: {
         en: 'Patients outside major urban hospitals face long travel delays to consult specialists, manage family records, or receive structured digital prescriptions.',
         bn: 'জেলা ও মফস্বল পর্যায়ের রোগীদের জন্য বিশেষজ্ঞ ডাক্তারের অ্যাপয়েন্টমেন্ট, অনলাইন পরামর্শ এবং ডিজিটাল প্রেসক্রিপশন সংরক্ষণ এখনো বড় চ্যালেঞ্জ।',
@@ -343,7 +343,7 @@ export const PROJECTS_DATA = {
       title: 'FruitXchange',
       category: 'B2B Agri-Commerce Marketplace',
       year: '2026',
-      role: 'Full-Stack Developer & System Architect',
+      role: 'Project Developer',
       problem: {
         en: 'Regional fruit growers in Bangladesh lose margin across opaque middlemen tiers with no structured bulk discovery or direct wholesale inquiry channel.',
         bn: 'বাংলাদেশের মৌসুমি ফল চাষিরা মধ্যস্বত্বভোগীদের জটিল শৃঙ্খলে ন্যায্য দাম থেকে বঞ্চিত হন; পাইকারি ক্রেতাদের সাথে সরাসরি লেনদেনের কোনো কাঠামোবদ্ধ মাধ্যম নেই।',
@@ -384,7 +384,7 @@ export const PROJECTS_DATA = {
       title: 'FabricLink BD',
       category: 'B2B Garments & Textile Portal',
       year: '2026',
-      role: 'Full-Stack MERN Engineer',
+      role: 'Project Developer',
       problem: {
         en: 'Garment factories and buying houses in Bangladesh spend days chasing fabric GSM specs, MOQs, and trim availability across disconnected supplier spreadsheets.',
         bn: 'বাংলাদেশের গার্মেন্টস ফ্যাক্টরি ও বায়িং হাউসগুলোর ফ্যাব্রিক GSM, MOQ ও অ্যাক্সেসরিজ সোর্সিং এখনো বিচ্ছিন্ন স্প্রেডশিট ও ফোনের ওপর নির্ভরশীল।',
@@ -425,7 +425,7 @@ export const PROJECTS_DATA = {
       title: 'GSTU Course Registration System',
       category: 'University Academic Portal',
       year: '2026',
-      role: 'Lead Full-Stack Developer',
+      role: 'Student Project Developer',
       problem: {
         en: 'Manual paper forms and disconnected fee slips create bottlenecks every semester for students, faculty advisors, and administrative staff at GSTU.',
         bn: 'হাতে-কলমে ফর্ম পূরণ ও আলাদা ব্যাংক রসিদের কারণে প্রতি সেমিস্টারে শিক্ষার্থী, শিক্ষক ও প্রশাসনিক কর্মকর্তাদের দীর্ঘ জটিলতায় পড়তে হয়।',
@@ -466,7 +466,7 @@ export const PROJECTS_DATA = {
       title: 'TutorKhujo',
       category: 'Location-Aware Tutor Matching',
       year: '2026',
-      role: 'Full-Stack Developer',
+      role: 'Project Developer',
       problem: {
         en: 'Guardians and university student tutors across Bangladesh rely on noisy social media groups and commission agencies to find reliable home or online tuition.',
         bn: 'বাংলাদেশে অভিভাবক ও টিউটররা এখনো অগোছালো সোশ্যাল মিডিয়া গ্রুপ বা কমিশনভিত্তিক এজেন্সির ওপর নির্ভর করেন — যাচাইকৃত ও এলাকাভিত্তিক ম্যাচিংয়ের অভাব রয়েছে।',
@@ -544,56 +544,56 @@ export const JOURNEY_DATA = {
       year: '2023',
       tag: 'NOV 2023 · B.SC. CSE',
       title: {
-        en: 'B.Sc. in CSE at GSTU & Core Web Foundations',
-        bn: 'GSTU-তে সিএসই ও ওয়েব ফাউন্ডেশন',
+        en: 'B.Sc. in CSE at GSTU & Programming Core',
+        bn: 'GSTU-তে সিএসই ও প্রোগ্রামিং ভিত্তি',
       },
       description: {
-        en: 'Started B.Sc. in Computer Science & Engineering at Gopalganj Science and Technology University (GSTU) in November 2023, mastering C, C++, SQL schema design, and modern JavaScript.',
-        bn: 'নভেম্বর ২০২৩-এ গোপালগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ে সিএসই-তে ভর্তি হয়ে C, C++, SQL ডেটাবেজ ও আধুনিক জাভাস্ক্রিপ্টে দক্ষতা অর্জন।',
+        en: 'Started B.Sc. in Computer Science & Engineering at Gopalganj Science and Technology University (GSTU) in November 2023, building foundations in C, C++, SQL, and Python.',
+        bn: 'নভেম্বর ২০২৩-এ গোপালগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ে সিএসই-তে ভর্তি হয়ে C, C++, SQL ও Python-এ ভিত্তি তৈরি।',
       },
-      stack: ['C', 'C++', 'SQL', 'JavaScript', 'Git'],
+      stack: ['C', 'C++', 'SQL', 'Python', 'Git'],
     },
     {
       id: 'mern-2024',
       year: '2024',
-      tag: 'FULL-STACK',
+      tag: 'WEB FOUNDATIONS',
       title: {
-        en: 'MERN Stack & Real-Time Systems',
-        bn: 'মার্ন স্ট্যাক ও রিয়েল-টাইম সিস্টেম',
+        en: 'Web Development & MERN Basics',
+        bn: 'ওয়েব ডেভেলপমেন্ট ও মার্ন পরিচিতি',
       },
       description: {
-        en: 'Mastered MongoDB, Express, React, Node.js, and Tailwind CSS — building authenticated REST APIs, role-based portals, and live WebSocket communication.',
-        bn: 'MongoDB, Express, React, Node.js এবং Tailwind CSS-এ দক্ষ হয়ে অথেনটিকেটেড REST API ও রিয়েল-টাইম সকেট সিস্টেম নির্মাণ।',
+        en: 'Learned foundational web development with React, Node.js, Express, MongoDB, and Tailwind CSS — building REST APIs and functional project prototypes.',
+        bn: 'React, Node.js, Express, MongoDB ও Tailwind CSS দিয়ে ওয়েব ডেভেলপমেন্ট, REST API ও প্রজেক্ট প্রোটোটাইপ তৈরির হাতেখড়ি।',
       },
-      stack: ['MongoDB', 'Express', 'React', 'Node.js', 'Tailwind'],
+      stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind'],
     },
     {
       id: 'ds-2025',
       year: '2025',
-      tag: 'DATA SCIENCE',
+      tag: 'CORE FOCUS · DS & ML',
       title: {
-        en: 'Applied Python & Data Science Track',
-        bn: 'পাইথন ও ডেটা সায়েন্স যাত্রা',
+        en: 'Data Science & Machine Learning Track',
+        bn: 'ডেটা সায়েন্স ও মেশিন লার্নিং ফোকাস',
       },
       description: {
-        en: 'Expanded into Python data analysis and machine learning foundations — cleaning structured datasets, plotting visual diagnostics, and prototyping Scikit-learn models.',
-        bn: 'Python-এ ডেটা অ্যানালাইসিস ও মেশিন লার্নিং অনুশীলন — Pandas, NumPy, Matplotlib ও Scikit-learn ব্যবহার করে ডেটা-চালিত মডেলিং।',
+        en: 'Committed fully to Python Data Science and Machine Learning — data cleaning with Pandas/NumPy, exploratory diagnostics in Matplotlib, and cross-validated Scikit-learn modeling pipelines.',
+        bn: 'সম্পূর্ণভাবে Python ডেটা সায়েন্স ও মেশিন লার্নিং-এ মনোনিবেশ — Pandas/NumPy দিয়ে ডেটা ক্লিনিং, Matplotlib বিশ্লেষণ এবং Scikit-learn মডেলিং পাইপলাইন।',
       },
       stack: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Scikit-learn'],
     },
     {
       id: 'builds-2026',
       year: '2026',
-      tag: 'SHIPPING PRODUCTS',
+      tag: 'DEPLOYED ML & PROJECTS',
       title: {
-        en: 'Six ML & Full-Stack Systems Built',
-        bn: 'এমএল ও ফুল-স্ট্যাক মিলিয়ে ছয়টি সিস্টেম',
+        en: 'MindPulse ML Deployment & Portfolio Builds',
+        bn: 'MindPulse এমএল ডিপ্লয়মেন্ট ও প্রজেক্টসমূহ',
       },
       description: {
-        en: 'Shipped MindPulse (Random Forest + FastAPI, live on Render) alongside CareBridge, FruitXchange, FabricLink BD, GSTU Course Registration System, and TutorKhujo — ready for Data Science, ML, and software engineering internships.',
-        bn: 'MindPulse (Random Forest + FastAPI, Render-এ লাইভ) সহ CareBridge, FruitXchange, FabricLink BD, GSTU কোর্স রেজিস্ট্রেশন ও TutorKhujo নির্মাণ — ডেটা সায়েন্স, এমএল ও সফটওয়্যার ইঞ্জিনিয়ারিং ইন্টার্নশিপের জন্য প্রস্তুত।',
+        en: 'Deployed MindPulse (tuned Random Forest + FastAPI, live on Render) alongside five supporting web project builds — actively pursuing Data Science and Machine Learning internships.',
+        bn: 'MindPulse (টিউনড Random Forest + FastAPI, Render-এ লাইভ) ডিপ্লয় ও পাশাপাশি পাঁচটি ওয়েব প্রজেক্ট নির্মাণ — এখন ডেটা সায়েন্স ও মেশিন লার্নিং ইন্টার্নশিপের জন্য প্রস্তুত।',
       },
-      stack: ['ML & FastAPI', 'Telemedicine', 'B2B Marketplaces', 'University Portal', 'Tutor Matching'],
+      stack: ['ML & FastAPI', 'Scikit-learn', 'Telemedicine', 'University Portal', 'Web Prototypes'],
     },
   ],
 };
@@ -606,8 +606,8 @@ export const RESUME_DATA = {
     bn: 'সম্পূর্ণ কারিগরি জীবনবৃত্তান্ত দেখুন।',
   },
   subcopy: {
-    en: 'One-page concise CV covering GSTU CSE coursework, Python Data Science & ML pipelines, and secondary MERN full-stack builds — preview right in the browser or download the PDF.',
-    bn: 'GSTU সিএসই শিক্ষা, পাইথন ডেটা সায়েন্স ও এমএল পাইপলাইন এবং MERN স্ট্যাক প্রজেক্টের সংক্ষিপ্ত পিডিএফ — সরাসরি প্রিভিউ দেখুন বা ডাউনলোড করুন।',
+    en: 'One-page concise CV covering GSTU CSE coursework, Python Data Science & ML skills, MindPulse, and supporting web projects — preview right in the browser or download the PDF.',
+    bn: 'GSTU সিএসই শিক্ষা, পাইথন ডেটা সায়েন্স ও এমএল দক্ষতা, MindPulse এবং সহায়ক ওয়েব প্রজেক্টের সংক্ষিপ্ত পিডিএফ — সরাসরি প্রিভিউ দেখুন বা ডাউনলোড করুন।',
   },
   viewLabel: { en: 'View Resume PDF', bn: 'পিডিএফ প্রিভিউ' },
   downloadLabel: { en: 'Download CV', bn: 'সিভি ডাউনলোড' },
@@ -618,8 +618,8 @@ export const CONTACT_DATA = {
   sectionIndex: '06',
   sectionLabel: { en: 'Contact', bn: 'যোগাযোগ' },
   heading: {
-    en: 'Open to Data Science & ML internships, plus full-stack engineering collaborations.',
-    bn: 'ডেটা সায়েন্স ও এমএল ইন্টার্নশিপ এবং ফুল-স্ট্যাক ইঞ্জিনিয়ারিং সুযোগের জন্য যোগাযোগ করুন।',
+    en: 'Open to Data Science & Machine Learning internships, analytics work, and research.',
+    bn: 'ডেটা সায়েন্স ও মেশিন লার্নিং ইন্টার্নশিপ, ডেটা অ্যানালিটিক্স এবং রিসার্চ কাজের জন্য যোগাযোগ করুন।',
   },
   email: 'tanmoychadradeb@gmail.com',
   web3formsKey: 'a843ff96-9a9c-4d59-86f7-cfa1703f4ba1',
