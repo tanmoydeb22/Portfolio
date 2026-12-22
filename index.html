@@ -11,24 +11,21 @@
     <meta name="author" content="Tanmoy Chandra Deb" />
     <meta name="theme-color" content="#0A0A0C" />
 
+    <link rel="canonical" href="https://tanmoydeb.xyz/" />
+
     <!-- Open Graph / Social -->
-    <!-- TODO: No real deployment domain was found in netlify.toml, vercel.json, or README.md.
-         Once a production domain is confirmed:
-         1. Add <link rel="canonical" href="https://<your-domain>/" />
-         2. Add <meta property="og:url" content="https://<your-domain>/" />
-         3. Update og:image and twitter:image below to absolute https://<your-domain>/images/projects/fruitxchange.jpg URLs
-         4. Add "url": "https://<your-domain>/" to Person and WebSite in the JSON-LD script below
-         5. Create public/sitemap.xml (and public/robots.txt referencing it) -->
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tanmoydeb.xyz/" />
+    <meta property="og:site_name" content="Tanmoy Chandra Deb" />
     <meta property="og:title" content="Tanmoy — Full-Stack Builder &amp; Data Science" />
     <meta
       property="og:description"
       content="CSE student at Gopalganj Science and Technology University (GSTU). Building real-world digital products for Bangladesh: marketplaces, portals, and healthcare."
     />
-    <meta property="og:image" content="/images/projects/fruitxchange.jpg" />
+    <meta property="og:image" content="https://tanmoydeb.xyz/images/projects/mindpulse.jpg" />
     <meta
       property="og:image:alt"
-      content="FruitXchange B2B wholesale fruit marketplace interface built by Tanmoy Chandra Deb"
+      content="MindPulse Student Mental Health Score Predictor live interface built by Tanmoy Chandra Deb"
     />
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -37,10 +34,10 @@
       name="twitter:description"
       content="Building real-world digital products for Bangladesh: marketplaces, portals, healthcare."
     />
-    <meta name="twitter:image" content="/images/projects/fruitxchange.jpg" />
+    <meta name="twitter:image" content="https://tanmoydeb.xyz/images/projects/mindpulse.jpg" />
     <meta
       name="twitter:image:alt"
-      content="FruitXchange B2B wholesale fruit marketplace interface built by Tanmoy Chandra Deb"
+      content="MindPulse Student Mental Health Score Predictor live interface built by Tanmoy Chandra Deb"
     />
 
     <!-- Structured Data (Person + WebSite) using verified portfolio facts only -->
@@ -50,9 +47,11 @@
         "@graph": [
           {
             "@type": "Person",
-            "@id": "#tanmoy",
+            "@id": "https://tanmoydeb.xyz/#tanmoy",
             "name": "Tanmoy Chandra Deb",
             "alternateName": "Tanmoy",
+            "url": "https://tanmoydeb.xyz/",
+            "image": "https://tanmoydeb.xyz/images/portrait.jpg",
             "description": "Computer Science & Engineering (CSE) undergraduate at Gopalganj Science and Technology University (GSTU), focused on MERN stack web development and applied Data Science in Bangladesh.",
             "email": "mailto:tanmoychadradeb@gmail.com",
             "address": {
@@ -101,12 +100,13 @@
           },
           {
             "@type": "WebSite",
-            "@id": "#website",
+            "@id": "https://tanmoydeb.xyz/#website",
+            "url": "https://tanmoydeb.xyz/",
             "name": "Tanmoy — MERN Stack & Data Science",
             "description": "Portfolio of Tanmoy, Computer Science & Engineering student at Gopalganj Science and Technology University (GSTU), building B2B marketplaces, academic portals, telemedicine systems, and data-driven software for Bangladesh.",
             "inLanguage": ["en", "bn"],
             "author": {
-              "@id": "#tanmoy"
+              "@id": "https://tanmoydeb.xyz/#tanmoy"
             }
           }
         ]
