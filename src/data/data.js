@@ -621,7 +621,7 @@ export const CONTACT_DATA = {
     en: 'Open to Data Science & Machine Learning internships, analytics work, and research.',
     bn: 'ডেটা সায়েন্স ও মেশিন লার্নিং ইন্টার্নশিপ, ডেটা অ্যানালিটিক্স এবং রিসার্চ কাজের জন্য যোগাযোগ করুন।',
   },
-  email: 'tanmoychadradeb@gmail.com',
+  email: 'tanmoychandradeb@gmail.com',
   web3formsKey: 'a843ff96-9a9c-4d59-86f7-cfa1703f4ba1',
   whatsappDisplay: '+880 1965-986957',
   whatsappHref: 'https://wa.me/8801965986957',
